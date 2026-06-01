@@ -1,0 +1,37 @@
+rss:
+  sources:
+    - name: 'The Kathmandu Post'
+      url: 'https://kathmandupost.com/rss'
+      category: 'nepal'
+      language: 'en'
+      publisher: 'kathmandu-post'
+
+    - name: 'OnlineKhabar'
+      url: 'https://www.onlinekhabar.com/feed'
+      category: 'nepal'
+      language: 'ne'
+      publisher: 'online-khabar'
+
+    - name: 'Setopati'
+      url: 'https://www.setopati.com/feed'
+      category: 'nepal'
+      language: 'ne'
+      publisher: 'setopati'
+
+    - name: 'BBC Nepali'
+      url: 'https://feeds.bbci.co.uk/nepali/rss.xml'
+      category: 'world'
+      language: 'ne'
+      publisher: 'bbc-nepali'
+
+    - name: 'BBC World News'
+      url: 'https://feeds.bbci.co.uk/news/world/rss.xml'
+      category: 'world'
+      language: 'en'
+      publisher: 'bbc-world'
+
+    - name: 'USCIS Newsroom'
+      url: 'https://www.uscis.gov/news/rss'
+      category: 'us-immigration'
+      language: 'en'
+      publisher: 'uscis'
